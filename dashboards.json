@@ -128,6 +128,17 @@
       "roles": ["master", "buyer", "finance", "viewer"],
       "roleLabels": { "master": "마스터", "buyer": "구매", "finance": "재무", "viewer": "조회" },
       "visiblePositions": []
+    },
+    {
+      "slug": "grant-radar",
+      "name": "지원사업 레이더",
+      "description": "정부 지원사업 공고 수집·담당 배정·선정 이후 일정 관리",
+      "category": "strategy",
+      "path": "https://biteme-grant-radar.vercel.app",
+      "type": "external",
+      "status": "active",
+      "owner": "전략기획팀",
+      "tags": ["지원사업", "바우처", "공고"]
     }
   ]
 }
