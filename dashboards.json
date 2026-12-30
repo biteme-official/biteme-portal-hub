@@ -139,6 +139,18 @@
       "status": "active",
       "owner": "전략기획팀",
       "tags": ["지원사업", "바우처", "공고"]
+    },
+    {
+      "slug": "distributor",
+      "name": "해외 총판 관리",
+      "description": "중국·대만 총판 주문·입금·인보이스·나라별 가격 관리",
+      "category": "global",
+      "path": "https://biteme-distributor.vercel.app",
+      "type": "external",
+      "status": "active",
+      "owner": "전략기획팀",
+      "tags": ["글로벌", "총판", "수출"],
+      "github": "https://github.com/biteme-official/biteme-distributor"
     }
   ]
 }
